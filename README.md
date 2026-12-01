@@ -1,8 +1,4 @@
-<h1 align="center">
-  <img src="https://github.com/DMOJ/online-judge/blob/master/logo.png?raw=true" width="120px">
-  <br>
-  DMOJ: Modern Online Judge
-</h1>
+
 <p align="center">
   <a href="https://github.com/DMOJ/online-judge/actions?query=workflow%3Abuild">
     <img alt="Build Status" src="https://img.shields.io/github/actions/workflow/status/DMOJ/online-judge/build.yml?branch=master"/>
@@ -10,14 +6,12 @@
   <a href="LICENSE.md">
     <img alt="License" src="https://img.shields.io/github/license/DMOJ/online-judge"/>
   </a>
-  <a href="https://dmoj.ca/about/discord/">
-    <img src="https://img.shields.io/discord/677340492651954177?color=%237289DA&label=Discord"/>
-  </a>
+  
 </p>
 
 A modern open-source online judge and contest platform system. It has been used to host thousands of competitions, including several national olympiads.
 
-See it live at [dmoj.ca](https://dmoj.ca/)!
+See it live at [accioj.8bit.ca](https://accioj.8bit.ca/)!
 
 ## Features
 
